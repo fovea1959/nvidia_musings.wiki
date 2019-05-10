@@ -49,4 +49,24 @@ python3 setup.py install
 sudo apt install libfreetype6-dev pkg-config libpng-dev
 pip3 install jupyter
 pip3 install matplotlib
+
+# get data
+cd ..
+# pwd is now ~/zafer
+wget https://download.pytorch.org/tutorial/hymenoptera_data.zip
+
+mkdir data
+cd data
+unzip ../hymenoptera_data.zip 
+
+# get notebook
+cd ..
+# pwd is now ~/zafer
+wget https://pytorch.org/tutorials/_downloads/62840b1eece760d5e42593187847261f/transfer_learning_tutorial.ipynb
+
+# set up notebook (one time)
+
+# the docs only had -generate-config. needs '--' not '-'
+jupyter notebook --generate-config
+jupyter notebook password
 ```
